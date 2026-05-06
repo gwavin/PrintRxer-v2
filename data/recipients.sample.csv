@@ -1,0 +1,4 @@
+Name,Title,First Name,Middle Name,Last Name,Name Split 1,Name Split 2,Name Split 3,E-mail Address,Business Street,Business Street 2,Business Phone,Business State,Job Title,Anniversary,Government ID Number,ID 2
+Example Street Pharmacy,,,,,Example Street Pharmacy,,,example.street.pharmacy@example.invalid,1 Example Street,Suite 1,555-0100,Dublin,Community Pharmacy,example street;dublin,PHARM001,EXAMPLE01
+Harbour Road Pharmacy,,,,,Harbour Road Pharmacy,,,harbour.road.pharmacy@example.invalid,2 Harbour Road,,555-0101,Cork,Community Pharmacy,harbour road;cork,PHARM002,EXAMPLE02
+Review Avenue Pharmacy,,,,,Review Avenue Pharmacy,,,review.avenue.pharmacy@example.invalid,3 Review Avenue,,555-0102,Galway,Community Pharmacy,review avenue;galway,PHARM003,EXAMPLE03

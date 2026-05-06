@@ -1,0 +1,55 @@
+{
+  "Printer": {
+    "Name": "printRxer",
+    "DriverName": "PrintRxer XPS Driver",
+    "PortName": "printrx:"
+  },
+  "Paths": {
+    "WorkingRoot": "%ProgramData%\\printRxer\\work",
+    "RecipientsCsvPath": "%ProgramData%\\printRxer\\data\\recipients"
+  },
+  "Recipients": {
+    "NameColumn": "Name",
+    "EmailColumn": "E-mail Address",
+    "MatchTermsColumn": "",
+    "ActiveColumn": "",
+    "AliasSeparator": ";",
+    "PreferredFilePrefix": "HM Recipients List",
+    "MinimumAliasLength": 4
+  },
+  "Mail": {
+    "SendMode": "Display",
+    "UnmatchedMode": "Picker",
+    "AllowDirectSend": true,
+    "RecipientOverride": "",
+    "Cc": "",
+    "Bcc": "",
+    "SubjectTemplate": "MN-CMS - {SenderFacilitySubjectSegment}Electronically transmitted Rx",
+    "BodyTemplate": "Hi,\r\n\r\nPlease see the attached electronically transmitted prescription.\r\n{PatientNameLine}{SenderNameLine}{SenderFacilityLine}{SenderPhoneLine}\r\n{UserMessageBlock}Kind regards,\r\nMN-CMS",
+    "AttachmentNameTemplate": "Rx-{GeneratedAtFile}-{SenderFileLabel}.pdf",
+    "CustomMessage": "",
+    "SendUsingAccountSmtp": ""
+  },
+  "Rendering": {
+    "Dpi": 150,
+    "JpegQuality": 85
+  },
+  "Processing": {
+    "PollIntervalSeconds": 5,
+    "PickerInactivityTimeoutSeconds": 180,
+    "ArchiveRetentionDays": 30,
+    "MinimumFreeDiskBytes": 268435456,
+    "MaxInputBytes": 104857600,
+    "MaxPageCount": 250,
+    "MaxRenderedPixelsPerPage": 50000000,
+    "JobPreparationTimeoutSeconds": 180,
+    "RenderTimeoutSeconds": 180,
+    "MetadataGraceSeconds": 10,
+    "RequireJobOwnerMatch": false
+  },
+  "Logging": {
+    "VerboseConsole": false,
+    "MaxLogBytes": 10485760,
+    "MaxLogFiles": 5
+  }
+}
